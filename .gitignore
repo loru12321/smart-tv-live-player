@@ -9,3 +9,17 @@ node_modules/
 *.jks
 **/password.txt
 **/__pycache__/
+*.png
+*.jpg
+*.jpeg
+*.webp
+downloaded/
+.playwright-cli/
+.superpowers/
+_claude/logs/
+_claude/shots/
+_claude/apk/
+_claude/panel/
+_claude/clash/
+douyin-tv-custom/keystore/
+douyin-tv-custom/.gradle/

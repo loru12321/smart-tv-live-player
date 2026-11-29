@@ -1,0 +1,15 @@
+#EXTM3U
+#EXTINF:-1 group-title="山东卫视测试",山东卫视 江苏移动
+http://183.207.248.71/cntv/live1/HD-2500k-1080P-shandongstv/HD-2500k-1080P-shandongstv
+#EXTINF:-1 group-title="山东卫视测试",山东卫视 河南移动
+http://39.134.115.163:8080/PLTV/88888910/224/3221225697/index.m3u8
+#EXTINF:-1 group-title="山东卫视测试",山东卫视 江苏移动二
+http://223.110.245.139/PLTV/4/224/3221227448/index.m3u8
+#EXTINF:-1 group-title="山东卫视测试",山东卫视 浙江
+http://125.210.152.18:9090/live/SDWSHD_H265.m3u8
+#EXTINF:-1 group-title="青岛地方台测试",青岛 QTV1
+http://119.166.53.110:85/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="青岛地方台测试",青岛 QTV6
+http://119.166.53.110:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 group-title="齐鲁频道测试",齐鲁官方直连
+http://livealone302.iqilu.com/iqilu/qlpd.m3u8
